@@ -1,0 +1,8 @@
+.page {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.intro {
+  padding: 1.5rem;
+}

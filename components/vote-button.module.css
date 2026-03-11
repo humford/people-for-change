@@ -1,0 +1,24 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  border: 1px solid rgba(23, 34, 55, 0.12);
+  background: rgba(255, 248, 235, 0.85);
+  border-radius: 999px;
+  padding: 0.7rem 1rem;
+  color: var(--blue-deep);
+  font-family: var(--font-display);
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.active {
+  background: linear-gradient(135deg, var(--accent), var(--accent-strong));
+  color: #fff;
+}
+
+.error {
+  margin-top: 0.4rem;
+  color: var(--danger);
+  font-size: 0.9rem;
+}
